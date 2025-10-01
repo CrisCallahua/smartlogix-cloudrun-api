@@ -1,0 +1,9 @@
+fastapi==0.112.2
+uvicorn[standard]==0.30.6
+SQLAlchemy==2.0.35
+pydantic==2.9.2
+psycopg2-binary==2.9.9
+google-cloud-sql-connector==1.11.1
+pg8000==1.31.2
+google-cloud-secret-manager==2.20.2
+python-dotenv==1.0.1
